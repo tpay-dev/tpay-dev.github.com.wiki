@@ -17,9 +17,11 @@
 
 
 ￼￼￼￼￼￼￼￼￼
-가맹점에서 서비스 구현 시(Web 혹은 App) 사용자의 결제요청은 가맹점 Server 로 요청 받아
-tPay 서버(webtx.tpay.co.kr)로 요청하는 방식이 되어야 합니다.
-반드시 위의 Flow 와 같이 1, 2 구간을 거쳐 결제요청을 하셔야 합니다.
-가맹점 API_KEY 는 절대 노출되어선 안됩니다.
--
-- -Welcome to the tpay-dev.github.com wiki!
+* 가맹점에서 서비스 구현 시(Web 혹은 App) 사용자의 결제요청은 가맹점 Server 로 요청 받아 tPay 서버(webtx.tpay.co.kr)로 요청하는 방식이 되어야 합니다.
+* 반드시 위의 Flow 와 같이 1, 2 구간을 거쳐 결제요청을 하셔야 합니다.
+* 가맹점 API_KEY 는 절대 노출되어선 안됩니다.
+
+# 4. API Reference
+
+## (1) 카드번호로 결제
+
